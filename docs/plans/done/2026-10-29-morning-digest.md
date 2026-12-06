@@ -1,6 +1,6 @@
 ---
 plan: morning-digest
-status: ready
+status: done
 owner: rook
 opened: 2026-10-29
 ---
@@ -77,3 +77,13 @@ page again with `LANE_MARKER` unset (the banner reads "no marker set") and uploa
 link. Move this plan to `docs/plans/done/` with its issue list.
 
 Done when: the preview link no longer shows the lane marker.
+
+## Issues
+
+- [#1 — Run log reader and shared digest contract](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/1)
+- [#2 — Digest page: GET /digest/:night](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/2)
+- [#3 — Digest JSON: GET /api/digest/:night](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/3)
+- [#4 — Status board: link nights to their digests](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/4)
+- [#5 — Digest route tests with temporary run logs](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/5)
+- [#6 — Export and send the public HTML review preview](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/6)
+- [#7 — After review, remove preview marker and archive the plan](https://github.com/lukasznall/mega-s01e04-before-i-looked/issues/7)
